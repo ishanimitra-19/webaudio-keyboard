@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebAudio Keyboard Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrap">
+      <h1>WebAudio Keyboard</h1>
+
+      <section class="panel">
+        <button id="startBtn">Start Audio</button>
+
+        <label>
+          Waveform
+          <select id="waveform">
+            <option value="sine">sine</option>
+            <option value="sawtooth">sawtooth</option>
+            <option value="square">square</option>
+            <option value="triangle">triangle</option>
+          </select>
+        </label>
+
+        <label>
+          Attack (s)
+          <input id="attack" type="range" min="0.001" max="1.0" step="0.001" value="0.02" />
+        </label>
+
+        <label>
+          Decay (s)
+          <input id="decay" type="range" min="0.001" max="1.5" step="0.001" value="0.10" />
+        </label>
+
+        <label>
+          Sustain (0–1)
+          <input id="sustain" type="range" min="0.00" max="1.00" step="0.01" value="0.70" />
+        </label>
+
+        <label>
+          Release (s)
+          <input id="release" type="range" min="0.005" max="2.5" step="0.005" value="0.20" />
+        </label>
+
+        <div class="hint">
+          Click Start Audio once, then play with A through Z. Every key lights up with its own color.
+        </div>
+      </section>
+
+      <section id="piano" class="piano" aria-label="26 key piano"></section>
+      <section id="status" class="status"></section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
